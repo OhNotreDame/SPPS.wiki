@@ -1,4 +1,3 @@
-# SPListViews
 This Powershell module will help you manage SPListView object on your SharePoint Site.
 This module relies on an XML Configuration file to identify and handle the List Views to create, update or delete.
 
